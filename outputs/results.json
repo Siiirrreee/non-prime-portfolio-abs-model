@@ -1,0 +1,246 @@
+{
+  "data": {
+    "loans_all_grades": 39786,
+    "loans_non_prime": 17666,
+    "funded_non_prime": 220490500.0,
+    "lifetime_default_rate_non_prime": 0.20576248160307936,
+    "loan_months": 553240,
+    "first_issue": "2007-06",
+    "last_issue": "2011-12"
+  },
+  "snapshot": {
+    "open_loans": 14442,
+    "pool_balance": 152732449.73780286,
+    "by_state": {
+      "C": 149972960.50972182,
+      "D1": 629178.863105858,
+      "D2": 824054.2019869154,
+      "D3": 722982.5589929845,
+      "D4": 583273.6039952873
+    }
+  },
+  "roll_rate": {
+    "current_to_30": 0.005351032427862422,
+    "current_to_prepay": 0.008544366161684453
+  },
+  "backtest": {
+    "net_loss": {
+      "forecast": 8803759.28524647,
+      "actual": 9358327.286796018,
+      "total_error_pct": -0.05925930826676773,
+      "monthly_mape": 0.08550407058940541
+    },
+    "gross_co": {
+      "forecast": 9420156.927727243,
+      "actual": 10112476.16,
+      "total_error_pct": -0.06846189017594251,
+      "monthly_mape": 0.07164131804236613
+    },
+    "prepay": {
+      "forecast": 13728639.4101451,
+      "actual": 16968904.43588303,
+      "total_error_pct": -0.19095310707778834,
+      "monthly_mape": 0.185097577227299
+    },
+    "interest": {
+      "forecast": 20077828.606972735,
+      "actual": 19687605.66638769,
+      "total_error_pct": 0.019820741394229957,
+      "monthly_mape": 0.022299170045783395
+    },
+    "ending_balance": {
+      "forecast": 94763735.15606898,
+      "actual": 91598337.89387473,
+      "error_pct": 0.03455736572274559
+    }
+  },
+  "scenarios": {
+    "Base": {
+      "cum_net_loss": 14988274.064153206,
+      "cum_net_loss_pct_pool": 0.09813418228990439,
+      "ending_balance": 49571326.74420032
+    },
+    "Downside": {
+      "cum_net_loss": 20875472.67017425,
+      "cum_net_loss_pct_pool": 0.13668000942832617,
+      "ending_balance": 48661242.39032601
+    },
+    "Severe": {
+      "cum_net_loss": 26582879.062409207,
+      "cum_net_loss_pct_pool": 0.17404866554582388,
+      "ending_balance": 47763896.91158729
+    },
+    "Actual": {
+      "cum_net_loss": 17533483.73509598,
+      "cum_net_loss_pct_pool": 0.11479868073350402
+    }
+  },
+  "facility": {
+    "terms": {
+      "advance_rate": 0.85,
+      "cap_fg": 0.15,
+      "cap_60m": 0.6,
+      "cost_of_funds": 0.065,
+      "servicing_fee": 0.015,
+      "trig_dq60": 0.02,
+      "trig_nco": 0.12,
+      "trig_xs": 0.0
+    },
+    "opening": {
+      "elig": 150602139.37282768,
+      "elig_fg": 19738661.60891471,
+      "elig_60": 101190738.02164347,
+      "pool": 152732449.73780286
+    },
+    "opening_borrowing_base": 118806782.22864869,
+    "opening_excess_concentration_60m": 10829454.397946864,
+    "opening_excess_concentration_fg": 0.0,
+    "Base": {
+      "first_breach": {
+        "dq60": null,
+        "nco": null,
+        "xs": null,
+        "any": null
+      },
+      "peak_dq60": 0.015024313840032536,
+      "peak_nco": 0.09145751321024113,
+      "min_excess_spread": 0.011032035451782865,
+      "min_headroom": {
+        "dq60": 0.004975686159967465,
+        "nco": 0.02854248678975886,
+        "xs": 0.011032035451782865
+      },
+      "max_cash_shortfall": 488099.05780208483
+    },
+    "Downside": {
+      "first_breach": {
+        "dq60": "2012-08",
+        "nco": "2012-10",
+        "xs": "2012-07",
+        "any": "2012-07"
+      },
+      "peak_dq60": 0.02232619934292429,
+      "peak_nco": 0.13616807815049184,
+      "min_excess_spread": -0.036149988034258916,
+      "min_headroom": {
+        "dq60": -0.0023261993429242907,
+        "nco": -0.016168078150491844,
+        "xs": -0.036149988034258916
+      },
+      "max_cash_shortfall": 836032.4416639348
+    },
+    "Severe": {
+      "first_breach": {
+        "dq60": "2012-05",
+        "nco": "2012-07",
+        "xs": "2012-06",
+        "any": "2012-05"
+      },
+      "peak_dq60": 0.029494162318585166,
+      "peak_nco": 0.18023185496285313,
+      "min_excess_spread": -0.0826122671050032,
+      "min_headroom": {
+        "dq60": -0.009494162318585166,
+        "nco": -0.06023185496285313,
+        "xs": -0.0826122671050032
+      },
+      "max_cash_shortfall": 1183743.3070727503
+    }
+  },
+  "monte_carlo": {
+    "paths": 10000,
+    "phi": 0.85,
+    "sigma": 0.12,
+    "beta": 0.5,
+    "p_breach_12m": {
+      "dq60": 0.0789,
+      "nco": 0.0629,
+      "xs": 0.2877,
+      "any": 0.2888
+    },
+    "p_breach_24m": {
+      "dq60": 0.1718,
+      "nco": 0.1994,
+      "xs": 0.4694,
+      "any": 0.4716
+    },
+    "cum_net_loss_pct_pool": {
+      "p05": 0.08154826782044061,
+      "p50": 0.0973585706866795,
+      "p95": 0.11685395814896593,
+      "p99": 0.12600474585182941
+    },
+    "se_breach_any_24m": {
+      "antithetic": 0.0036333632168630116,
+      "iid_equivalent": 0.004992177499209976
+    }
+  },
+  "unit_economics": {
+    "sql_vs_pandas_max_abs_diff": 1.8388068845354155e-16,
+    "ncf_per_dollar_by_grade": {
+      "A": -0.025664887045850984,
+      "B": -0.006437460195840048,
+      "C": 0.0013069347351149163,
+      "D": 0.010789007910261286,
+      "E": 0.028193746960065495,
+      "F": 0.02467476009436774,
+      "G": 0.03666896803996725
+    },
+    "ncf_return_on_avg_balance_by_grade": {
+      "A": -0.01838640757058693,
+      "B": -0.004035353180037614,
+      "C": 0.0007761620784450631,
+      "D": 0.00626243143729244,
+      "E": 0.014746493488338784,
+      "F": 0.012394452938823361,
+      "G": 0.019115224513144027
+    },
+    "default_rate_by_grade": {
+      "A": 0.05969261279127417,
+      "B": 0.11906938097216452,
+      "C": 0.1671803723338676,
+      "D": 0.21220657276995306,
+      "E": 0.2536738978306508,
+      "F": 0.3064516129032258,
+      "G": 0.31761006289308175
+    },
+    "nonprime_purpose_worst": {
+      "small_business": -0.08504400800451084,
+      "renewable_energy": -0.07555059090928382,
+      "medical": -0.02713115591076652
+    },
+    "nonprime_purpose_best": {
+      "credit_card": 0.04440569989901612,
+      "wedding": 0.045373680532755485,
+      "car": 0.05499508111587759
+    },
+    "nonprime_purpose_funded": {
+      "small_business": 14477850.0,
+      "renewable_energy": 334500.0,
+      "medical": 2570575.0,
+      "educational": 967850.0,
+      "other": 14623575.0,
+      "moving": 1457950.0,
+      "major_purchase": 6648450.0,
+      "debt_consolidation": 126403150.0,
+      "house": 2476575.0,
+      "vacation": 599950.0,
+      "home_improvement": 14506225.0,
+      "credit_card": 27801175.0,
+      "wedding": 4498700.0,
+      "car": 3123975.0
+    },
+    "nonprime_total": {
+      "ncf_per_dollar": 0.012389204631554575,
+      "ncf_return_on_avg_balance": 0.006987440805616385,
+      "default_rate": 0.20576248160307936
+    }
+  },
+  "vintages_lifetime_cnl": {
+    "2007": 0.14712002775022665,
+    "2008": 0.14163855429217817,
+    "2009": 0.1034230472151969,
+    "2010": 0.1096229336220937,
+    "2011": 0.1487861310505213
+  }
+}
